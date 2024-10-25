@@ -1,4 +1,4 @@
-
+# monitor gimbal
 PROBLEM DEFINITION
 	A monitor gimbal is a stabilizing device that helps keep a camera or monitor steady, minimizing unwanted movements and vibrations. It's commonly used in filmmaking, photography, and live broadcasting to ensure smooth and steady footage, especially when moving.																	
 	3-Axis Stabilization: They typically provide stabilization on three axes (pitch, yaw, and roll) to counteract shakes and tilts.																	
