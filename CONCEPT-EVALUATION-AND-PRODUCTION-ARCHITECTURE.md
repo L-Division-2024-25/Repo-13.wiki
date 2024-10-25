@@ -1,4 +1,5 @@
-  | OBJECTIVES | WEIGHTS | 
+  | ASSIGN WEIGHTS TO THE OBJECTIVES|
+ | OBJECTIVES | WEIGHTS | 
 |---|---|
 | SAFETY  |10   |   
 | EASE OF USE  | 8  |   
