@@ -1,5 +1,10 @@
 # Activity 1  
-![e12312](https://github.com/user-attachments/assets/23f2d24e-30d3-4aca-a6cb-afb00ba9a62c)
+| TEAM 13 | Functions from User Perspective | Functions from Designer perspective|
+|----------|----------|----------|
+| Row 1    | Data 1   | Data 2   |
+| Row 2    | Data 3   | Data 4   |
+| Row 3    | Data 5   | Data 6   |
+
 
  # Activity - 3 : Morphological Chart
 ![WhatsApp Image 2024-10-25 at 15 22 01_75d2d789](https://github.com/user-attachments/assets/581c8625-bad3-4116-852c-383142b7426f)
