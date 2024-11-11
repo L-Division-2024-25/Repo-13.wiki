@@ -5,14 +5,14 @@
 
 
 # concept design
-|NO | SUBFUNCTIONS| CONCEPT 1 | CONCEPT 2 |CONCEPT 3 | CONCEPT 4 | Header 7 | Header 8 |
-|----------|----------|----------|----------|----------|----------|----------|----------|
-|1 | INPUT SYSTEM | buttons | Row 1, Cell 4 | Row 1, Cell 5 | Row 1, Cell 6 | Row 1, Cell 7 | Row 1, Cell 8 |
-|2| NOTIFY STATUS OF PASSWORD | biometric | Row 2, Cell 4 | Row 2, Cell 5 | Row 2, Cell 6 | Row 2, Cell 7 | Row 2, Cell 8 |
-| 3 | LOCKING SYSTEM | face recognisation | Row 3, Cell 4 | Row 3, Cell 5 | Row 3, Cell 6 | Row 3, Cell 7 | Row 3, Cell 8 |
-| 4 | SENSORS | | thermal imaging, | Row 4, Cell 5 | Row 4, Cell 6 | Row 4, Cell 7 | Row 4, Cell 8 |
-| 5| MECHANISM | Row 5, Cell 3 | Row 5, Cell 4 | Row 5, Cell 5 | Row 5, Cell 6 | Row 5, Cell 7 | Row 5, Cell 8 |
-|  6 | TYPE OF GIMBAL | Row 6, Cell 3 | Row 6, Cell 4 | Row 6, Cell 5 | Row 6, Cell 6 | Row 6, Cell 7 | Row 6, Cell 8 |
-|  7| BATTERIES | Row 7, Cell 3 | Row 7, Cell 4 | Row 7, Cell 5 | Row 7, Cell 6 | Row 7, Cell 7 | Row 7, Cell 8 |
+|NO | SUBFUNCTIONS| CONCEPT 1 | CONCEPT 2 |CONCEPT 3 | CONCEPT 4 | 
+|----------|----------|----------|----------|----------|----------|
+|1 | INPUT SYSTEM | buttons | screen control| on and off button| fingerprinter  | Row 1, Cell 7 | Row 1, Cell 8 |
+|2| NOTIFY STATUS OF PASSWORD | biometric | fingerprinter security| security pin | face lock| Row 2, Cell 7 | Row 2, Cell 8 |
+| 3 | LOCKING SYSTEM | face recognisation | Pattern: | pin | Swipe| Row 3, Cell 7 | Row 3, Cell 8 |
+| 4 | SENSORS |thermal imaging, | APS-C|Medium format: | Back-illuminated CMOS | Back-illuminated CMOS | Row 4, Cell 8 |
+| 5| MECHANISM | Gear-driven  | Spur transmission| Rotary stages| Planetary transmission| Row 5, Cell 7 | Row 5, Cell 8 |
+|  6 | TYPE OF GIMBAL | DJI RS 3| DJI RS 4 Pro| DJI RSC 2 | Zhiyun Weebill S| Row 6, Cell 7 | Row 6, Cell 8 |
+|  7| BATTERIES | nickel cadmium(NiCd)| Lithium polymer (LiPo)| Lithium-ion (Li-ion) |  liron phosphate batteries.| Row 7, Cell 7 | Row 7, Cell 8 |
 
 
