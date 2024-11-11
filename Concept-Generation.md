@@ -1,7 +1,12 @@
 
-
- # Activity - 3 : Morphological Chart
-![WhatsApp Image 2024-10-25 at 15 22 01_75d2d789](https://github.com/user-attachments/assets/581c8625-bad3-4116-852c-383142b7426f)
+| Serial No. | Subfunctions         | Means 1                                                   | Means 2                                              | Means 3                                              | Means 4                                              |
+|------------|-----------------------|-----------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|
+| 1          | Rotation of Camera    | ![Image 1](link-to-image-1)                               | ![Image 2](link-to-image-2)                          | ![Image 3](link-to-image-3)                          | ![Image 4](link-to-image-4)                          |
+| 2          | Start of Machine      | ![Image 5](link-to-image-5)                               | ![Image 6](link-to-image-6)                          | ![Image 7](link-to-image-7)                          | ![Image 8](link-to-image-8)                          |
+| 3          | Operation of Camera   | ![Image 9](link-to-image-9)                               | ![Image 10](link-to-image-10)                        | ![Image 11](link-to-image-11)                        | ![Image 12](link-to-image-12)                        |
+| 4          | Mounting              | ![Image 13](link-to-image-13)                             | ![Image 14](link-to-image-14)                        | ![Image 15](link-to-image-15)                        | ![Image 16](link-to-image-16)                        |
+| 5          |                       |                                                           |                                                      |                                                      |                                                      |
+| 6          |                       |                                                           |                                                      |                                                      |                                                      |
 
 
 # concept design
