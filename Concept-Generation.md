@@ -5,8 +5,7 @@
 | 2          | Start of Machine      | ![Image 5](link-to-image-5)                               | ![Image 6](link-to-image-6)                          | ![Image 7](link-to-image-7)                          | ![Image 8](link-to-image-8)                          |
 | 3          | Operation of Camera   | ![Image 9](link-to-image-9)                               | ![Image 10](link-to-image-10)                        | ![Image 11](link-to-image-11)                        | ![Image 12](link-to-image-12)                        |
 | 4          | Mounting              | ![Image 13](link-to-image-13)                             | ![Image 14](link-to-image-14)                        | ![Image 15](link-to-image-15)                        | ![Image 16](link-to-image-16)                        |
-| 5          |                       |                                                           |                                                      |                                                      |                                                      |
-| 6          |                       |                                                           |                                                      |                                                      |                                                      |
+         |                       |                                                           |                                                      |                                                      |                                                                                                                                                                                                                                                    |
 
 
 # concept design
