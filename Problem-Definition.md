@@ -1,11 +1,5 @@
-# monitor gimbal
-PROBLEM DEFINITION
-	A monitor gimbal is a stabilizing device that helps keep a camera or monitor steady, minimizing unwanted movements and vibrations. It's commonly used in filmmaking, photography, and live broadcasting to ensure smooth and steady footage, especially when moving.																	
-	3-Axis Stabilization: They typically provide stabilization on three axes (pitch, yaw, and roll) to counteract shakes and tilts.																	
-	Adjustable Payload: Many gimbals can accommodate different camera sizes and weights.																	
-	Control Features: Some come with remote control options, allowing operators to adjust settings or angles while filming.																	
-	Portability: Designed to be lightweight and easy to carry, making them ideal for on-the-go shoots.																	
-																																			
-     If you've been shooting long enough, you've heard the term "gimbal," but there's a high chance you may not know exactly what it is or what it can do. There are so many applications. You're going to want to know all this stuff
+A monitor gimbal is a stabilizing device that helps keep a camera or monitor steady, minimizing unwanted movements and vibrations. It's commonly used in filmmaking, photography, and live broadcasting to ensure smooth and steady footage, especially when moving.3-Axis Stabilization: They typically provide stabilization on three axes (pitch, yaw, and roll) to counteract shakes and tilts.Control Features: Some come with remote control options, allowing operators to adjust settings or angles while filming.Portability: Designed to be lightweight and easy to carry, making them ideal for on-the-go shoots.
 
+    The monitor gimbal is portable as it is lightweight for easy transport and it is having battery for power supply. The gimbal can use with any type of camera size and camera rotate about 360 angle.  It has tripod mounting system and special feature of remote control. The gimbal has height range of 30cm.
 
+    Camera stability matters. Whether you're shooting a music video or TV episode or web series or a movie, when it comes to making sure your shots are on point, you might want to get a [gimbal](https://nofilmschool.com/tag/gimbal). But what is a gimbal? And why are so many cinematographers using them for their [camera movements](https://nofilmschool.com/camera-angles)?
