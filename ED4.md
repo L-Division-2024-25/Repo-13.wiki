@@ -1,3 +1,22 @@
+# Monitor Gimbal
+
+### 1. Camera Rotation
+- **Tilt Rotation** (up/down movement)
+- **Pan Rotation** (left/right rotation)
+- **Roll Rotation** (clockwise/anticlockwise)
+
+### 2. Mounting
+- **Desk Mount** (using clamp or screw)
+- **Wall Mount** (using screw or anchors)
+- **Ceiling Mount** (hooks or screw)
+
+### 3. Control System
+- **Button Control**
+- **Remote Control**
+- **Sensor**
+- **Voice Command**
+
+
 ## Activity 2.2: Subsystem List
 
 | SL. No. | Subsystem         |
