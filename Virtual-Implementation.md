@@ -4,3 +4,9 @@ FLOW CHART
 
 
 
+CIRCUIT DIAGRAM OF MONITOR GIMBAL
+
+
+
+
+![WhatsApp Image 2024-12-09 at 22 34 33_c21b88fc](https://github.com/user-attachments/assets/feb54d26-e391-4f51-82c1-cedc032e2d4f)
